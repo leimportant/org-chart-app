@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "702423260768",
+    "project_id": "friendlychat-14653",
+    "storage_bucket": "friendlychat-14653.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:702423260768:android:081ef0f6b602477ccded05",
+        "android_client_info": {
+          "package_name": "com.dinosaurus.org_chart_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAq90nyNN49hTOrtGaCO9XU4ccxLnKEfaY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

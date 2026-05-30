@@ -1,0 +1,33 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "friendlychat-14653",
+          "appId": "1:702423260768:android:081ef0f6b602477ccded05",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "friendlychat-14653",
+          "configurations": {
+            "android": "1:702423260768:android:081ef0f6b602477ccded05",
+            "ios": "1:702423260768:ios:0b3d71553a94beb7cded05",
+            "macos": "1:702423260768:ios:0b3d71553a94beb7cded05",
+            "web": "1:702423260768:web:21c6b4485da214eecded05",
+            "windows": "1:702423260768:web:9139b2013dabcaa1cded05"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

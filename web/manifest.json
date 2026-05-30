@@ -1,0 +1,36 @@
+{
+    "name": "Org Chart Builder",
+    "short_name": "OrgChart",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FFFFFF",
+    "theme_color": "#667EEA",
+    "description": "Free org chart builder with drag & drop, export PDF/Image, and CV Analyzer. 100% offline.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "categories": ["productivity", "business", "utilities"],
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
